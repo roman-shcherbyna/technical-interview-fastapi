@@ -1,3 +1,5 @@
+Python 3.12.10
+
 ## 1. Create virtual environment --------------------------
 # Linux
 python3 -m venv venv
